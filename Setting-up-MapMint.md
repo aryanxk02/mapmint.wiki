@@ -1,4 +1,4 @@
-## Steps to be followed for installation
+## Installation
 
 ### 1. Prerequisites
 1. Head over to the OSGeo Live SourceForge page and download [OSGeoLive version 13](https://sourceforge.net/projects/osgeo-live/). It works best for MapMint. Make sure to download the .vmdk.7z.
@@ -11,8 +11,7 @@
 
 5. Once the OSGeo Live is up perfectly on the virtual machine, now we follow the steps given below for installing MapMint.
 
-### 2. Installing MapMint 
-#### Original : https://mapmint.github.io/workshops/MapMint/2018/introduction.html#installing-mapmint-on-the-osgeolive-12-0-vm
+### 2. Installing MapMint | [Original]( https://mapmint.github.io/workshops/MapMint/2018/introduction.html#installing-mapmint-on-the-osgeolive-12-0-vm)
 
 - Open the terminal and follow these steps: 
 
