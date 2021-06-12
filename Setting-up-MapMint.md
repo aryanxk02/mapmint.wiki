@@ -68,4 +68,4 @@
 
 - Before being able to access your MapMint instance, the last step is to edit the following files: /home/src/mapmint/public_map/assets/js/cfg.js and /home/src/mapmint/mapmint-ui/templates/preview/.htaccess to replace the following value: /~djay/progede2/public_map/assets by this one: /pm/assets.
 
-Good Work if you executed all the steps in the proper order, you are ready to launch your MapMint instance!
+Good Work :) if you executed all the steps in the proper order, you are ready to launch your MapMint instance!
