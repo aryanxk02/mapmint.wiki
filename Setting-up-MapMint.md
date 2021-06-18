@@ -25,9 +25,13 @@
 > sudo apt-get install ansible git python-setuptools openssh-server python-pip
 
 > cd
+
 > mkdir mm-install
+
 > cd mm-install
+
 > git clone git://github.com/mapmint/ansible-roles mapmint-setup
+
 > git checkout gsoc
 
 - For making your user able connect to the server on which to install MapMint, you must create a key to enable an automatic authentication. To do this use the following commands.
