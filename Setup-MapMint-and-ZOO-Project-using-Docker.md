@@ -23,6 +23,13 @@ git checkout gsoc
 ```
 
 ## Build the image
+
+Open your terminal inside the ZOO-Project directory and enter the following command.
+
+```
+sudo docker-compose up
+```
+
 Access the instance by the following links:
 
 ```
