@@ -1,0 +1,3 @@
+During the Google Summer of Code 2021 journey, I encountered unexpected errors but Documentation + Stack Overflow + Mentors helped me overcome these issues. Also I made a Google Sheet where I have stored some of the important links which have resolved such errors. You may find the link below of the same.
+
+[Google Sheet Link](https://docs.google.com/spreadsheets/d/1t6MB4tBAMTeJn8DOuCzEXoD_Aa4bZa86CLjAL7yh_WY/edit?usp=sharing)
